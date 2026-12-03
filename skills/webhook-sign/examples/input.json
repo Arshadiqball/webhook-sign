@@ -1,0 +1,6 @@
+{
+  "page": "Verify the signature header X-Hub-Signature-256.",
+  "line": "X-Hub-Signature-256",
+  "anchor": "signature",
+  "draft": "Verify the signature header X-Hub-Signature-256."
+}
